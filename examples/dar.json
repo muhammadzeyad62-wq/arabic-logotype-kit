@@ -1,0 +1,26 @@
+{
+  "word": "دار",
+  "subtitle": "مسار واحد مبني على شبكة، مش خط جاهز",
+  "source": { "kind": "svg", "path": "assets/dar-mark.svg" },
+  "canvas": 1024,
+  "margin": 64,
+  "fill": "#2B1A10",
+  "guide": "#C08A3E",
+  "palette": {
+    "gold": "#D4A762",
+    "dark": "#2B1A10",
+    "cream": "#F5EFE6",
+    "white": "#FFFFFF",
+    "black": "#000000"
+  },
+  "sizes": [1024, 512, 128, 32],
+  "print_mm": [120],
+  "sheet": true,
+  "sheet_sizes": [160, 96, 48, 24],
+  "sheet_footer": [
+    "dar - Arabic lettermark, one master path",
+    "files: SVG / print PDF / PNG 1024-512-128-32",
+    "the sheet is a preview; the vector is the deliverable"
+  ],
+  "outdir": "out/dar"
+}
