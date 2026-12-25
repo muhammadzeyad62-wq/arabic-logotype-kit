@@ -1,0 +1,8 @@
+# core pipeline
+numpy>=1.24
+Pillow>=10.0
+reportlab>=4.0
+
+# text-to-paths route only (fontpath): Arabic shaping
+uharfbuzz>=0.37
+fonttools>=4.40
